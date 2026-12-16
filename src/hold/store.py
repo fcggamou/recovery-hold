@@ -1,2 +1,2 @@
 def holds():
-    return {}
+    return {"pending": []}
